@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - MentorIA</title>
+    <link rel="stylesheet" href="background.css">
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+    <div class="bg-slideshow">
+        <div class="bg-image" style="background-image: url('image/im_1.jpg');"></div>
+        <div class="bg-image" style="background-image: url('image/im_2.jpg');"></div>
+    </div>
+    <div class="auth-container">
+        <div class="auth-box">
+            <img src="image/im_3.png" alt="MentorIA Logo" class="logo">
+            <h1>Inscription</h1>
+            <p>Créez votre compte pour commencer avec MentorIA.</p>
+            <form id="register-form">
+                <div class="input-group">
+                    <label for="username">Nom d'utilisateur</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="input-group">
+                    <label for="password">Mot de passe</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <button type="submit" class="auth-btn">S'inscrire</button>
+            </form>
+            <p class="auth-switch">Vous avez déjà un compte ? <a href="login.html">Connectez-vous</a></p>
+            <div id="error-message"></div>
+        </div>
+    </div>
+    <script type="module" src="auth.js"></script>
+</body>
+</html>

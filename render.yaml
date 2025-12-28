@@ -1,0 +1,14 @@
+services:
+  # Un service web pour notre Flask backend
+  - type: web
+    name: mentoria-app
+    env: python
+    # La commande pour installer tous les paquets
+    buildCommand: "pip install -r requirements.txt"
+    # La commande pour démarrer le serveur Gunicorn
+    startCommand: "gunicorn --chdir backend app:app"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0 # Ou votre version de Python souhaitée
+      - key: GEMINI_API_KEY
+        fromSecret: true # Indique que c'est une valeur secrète

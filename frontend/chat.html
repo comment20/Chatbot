@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MentorIA - Chatbot d'aide à la rédaction de mémoire</title>
+    <link rel="stylesheet" href="background.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-slideshow">
+        <div class="bg-image" style="background-image: url('image/im_1.jpg');"></div>
+        <div class="bg-image" style="background-image: url('image/im_2.jpg');"></div>
+    </div>
+    <div class="chat-container">
+        <div class="chat-header">
+            <img src="image/im_3.png" alt="MentorIA Logo" class="logo">
+            <h1>MentorIA</h1>
+            <p>Votre assistant pour la rédaction de mémoire</p>
+            <button id="logout-button" class="logout-btn">Déconnexion</button>
+        </div>
+        <div class="chat-messages" id="chat-messages">
+            <!-- Messages will be displayed here -->
+            <div class="message bot-message">
+                <p>Bonjour ! Je suis MentorIA, votre assistant pour la rédaction de mémoire. Posez-moi vos questions !</p>
+            </div>
+        </div>
+        <div class="typing-indicator" id="typing-indicator" style="display: none;">
+            <p>MentorIA is typing...</p>
+        </div>
+        <div class="chat-input">
+            <input type="text" id="user-input" placeholder="Tapez votre message...">
+            <button id="send-button">Envoyer</button>
+        </div>
+    </div>
+    <script type="module" src="main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</body>
+</html>
