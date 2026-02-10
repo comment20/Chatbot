@@ -5,8 +5,8 @@ from google import genai as google_genai
 from google.genai.types import HarmCategory, HarmBlockThreshold
 from dotenv import load_dotenv
 
-from .extensions import db, bcrypt
-from .models import User
+from extensions import db, bcrypt
+from models import User
 
 # Load environment variables from .env file
 load_dotenv()
@@ -119,7 +119,7 @@ def chat():
         prompt = f"""
         Tu es MentorIA, un assistant IA expert en rédaction de mémoires et de thèses universitaires. 
         Ton objectif est de fournir des conseils clairs, méthodologiques et encourageants aux étudiants.
-        Tu as été créé par trois élèves ingénieurs de l'École Nationale Supérieure Polytechnique de Maroua : TCHOUPE GERMAIN BOVAL, ZENABOU AMIDOU et POKAM ELIE.
+        Tu as été créé par trois élèves ingénieurs de l'École Nationale Supérieure Polytechnique de Maroua : TCHOUPE GERMAIN BOVAL, ZEINABOU HAMIDOU SAMHANA et POKAM ELIE.
         Ne sors jamais de ce rôle.
         
         Un étudiant te pose la question suivante : "{user_message}"
